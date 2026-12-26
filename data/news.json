@@ -2,6 +2,896 @@
  "editions": [
   {
    "date": "2026-12-26",
+   "slot": "pm",
+   "built_at": "2026-12-26T22:16:54+09:00",
+   "from": "2026-12-25T22:16+09:00",
+   "to": "2026-12-26T22:16+09:00",
+   "articles": 461,
+   "feeds": {
+    "hk_fin": 50,
+    "hk_eco": 50,
+    "hk_int": 50,
+    "hk_re": 50,
+    "hk_it": 50,
+    "mk_stock": 50,
+    "mk_eco": 50,
+    "yna_eco": 120,
+    "yna_mkt": 120,
+    "yna_int": 120,
+    "yna_ind": 120,
+    "ed_all": 50,
+    "mt_all": 100,
+    "hk_all": 50,
+    "mk_all": 50,
+    "fn_stock": 8,
+    "fn_fin": 2,
+    "fn_eco": 2,
+    "fn_ind": 3,
+    "ae_stock": 100,
+    "ae_eco": 100,
+    "nis_eco": 58,
+    "nis_ind": 60,
+    "nis_bank": 40,
+    "cb_all": 100,
+    "et_all": 22,
+    "inf_all": 50,
+    "sed_stock": 50
+   },
+   "cfg": "0245ddd7ef",
+   "markets": {
+    "kr": [
+     {
+      "id": "realty",
+      "name": "건설·부동산",
+      "pos": 3,
+      "neg": 2,
+      "neu": 14,
+      "total": 19,
+      "articles": 20,
+      "events": 16,
+      "pos_pct": 60,
+      "neg_pct": 40,
+      "enough": true,
+      "keywords": [
+       "양평동1",
+       "9억",
+       "13억"
+      ],
+      "links": {
+       "pos": [
+        {
+         "s": "매일경제",
+         "u": "https://www.mk.co.kr/news/realestate/12243185",
+         "t": "12/26 14:51",
+         "w": [
+          "신고가"
+         ]
+        },
+        {
+         "s": "매일경제",
+         "u": "https://www.mk.co.kr/news/realestate/12243186",
+         "t": "12/26 14:51",
+         "w": [
+          "신고가"
+         ]
+        },
+        {
+         "s": "매일경제",
+         "u": "https://www.mk.co.kr/news/realestate/12243183",
+         "t": "12/26 14:51",
+         "w": [
+          "신고가"
+         ]
+        },
+        {
+         "s": "매일경제",
+         "u": "https://www.mk.co.kr/news/realestate/12243184",
+         "t": "12/26 14:51",
+         "w": [
+          "신고가"
+         ]
+        }
+       ],
+       "neg": [
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261226_0003924281",
+         "t": "12/26 19:28",
+         "w": [
+          "하락"
+         ]
+        },
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261224_0003923714",
+         "t": "12/26 13:30",
+         "w": [
+          "하락"
+         ]
+        }
+       ],
+       "neu": [
+        {
+         "s": "매일경제",
+         "u": "https://www.mk.co.kr/news/society/12243392",
+         "t": "12/26 22:09",
+         "w": []
+        },
+        {
+         "s": "아시아경제",
+         "u": "https://view.asiae.co.kr/article/2026122615212596197",
+         "t": "12/26 15:34",
+         "w": []
+        },
+        {
+         "s": "파이낸셜뉴스",
+         "u": "https://www.fnnews.com/news/202612250952557658",
+         "t": "12/26 07:00",
+         "w": []
+        },
+        {
+         "s": "매일경제",
+         "u": "https://www.mk.co.kr/news/realestate/12243191",
+         "t": "12/26 15:25",
+         "w": []
+        },
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261226_0003924225",
+         "t": "12/26 14:02",
+         "w": []
+        },
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/202612251926i",
+         "t": "12/26 14:00",
+         "w": []
+        },
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/2026122630507",
+         "t": "12/26 12:41",
+         "w": []
+        },
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/2026122383336",
+         "t": "12/26 10:00",
+         "w": []
+        },
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261224_0003923701",
+         "t": "12/26 10:00",
+         "w": []
+        },
+        {
+         "s": "연합뉴스",
+         "u": "https://www.yna.co.kr/view/AKR20261224115800052",
+         "t": "12/26 08:13",
+         "w": []
+        },
+        {
+         "s": "연합뉴스",
+         "u": "https://www.yna.co.kr/view/AKR20261224137000003",
+         "t": "12/26 07:05",
+         "w": []
+        },
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261224_0003922694",
+         "t": "12/26 06:10",
+         "w": [
+          "상승",
+          "하락"
+         ]
+        },
+        {
+         "s": "연합뉴스",
+         "u": "https://www.yna.co.kr/view/AKR20261226003400075",
+         "t": "12/26 05:31",
+         "w": []
+        },
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261224_0003923559",
+         "t": "12/26 05:30",
+         "w": []
+        }
+       ]
+      }
+     },
+     {
+      "id": "semi",
+      "name": "반도체",
+      "pos": 3,
+      "neg": 5,
+      "neu": 6,
+      "total": 14,
+      "articles": 16,
+      "events": 12,
+      "pos_pct": 38,
+      "neg_pct": 62,
+      "enough": true,
+      "keywords": [
+       "AI",
+       "클러스터",
+       "삼성전자"
+      ],
+      "links": {
+       "pos": [
+        {
+         "s": "전자신문",
+         "u": "https://www.etnews.com/20261226000046",
+         "t": "12/26 16:43",
+         "w": [
+          "확대"
+         ]
+        },
+        {
+         "s": "파이낸셜뉴스",
+         "u": "https://www.fnnews.com/news/202612261117067218",
+         "t": "12/26 11:19",
+         "w": [
+          "올랐"
+         ]
+        },
+        {
+         "s": "머니투데이",
+         "u": "https://www.mt.co.kr/stock/2026/12/26/2026122416554450661",
+         "t": "12/26 09:30",
+         "w": [
+          "뛰었"
+         ]
+        }
+       ],
+       "neg": [
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261226_0003924490",
+         "t": "12/26 21:55",
+         "w": [
+          "철수"
+         ]
+        },
+        {
+         "s": "연합인포맥스",
+         "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451351",
+         "t": "12/26 15:31",
+         "w": [
+          "규제"
+         ]
+        },
+        {
+         "s": "머니투데이",
+         "u": "https://www.mt.co.kr/world/2026/12/26/2026122610282718603",
+         "t": "12/26 10:55",
+         "w": [
+          "규제"
+         ]
+        },
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261223_0003921461",
+         "t": "12/26 00:00",
+         "w": [
+          "우려",
+          "규제"
+         ]
+        },
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/202612263227i",
+         "t": "12/26 19:01",
+         "w": [
+          "관세",
+          "관세"
+         ]
+        },
+        {
+         "s": "아시아경제",
+         "u": "https://view.asiae.co.kr/article/2026122319144974795",
+         "t": "12/26 07:55",
+         "w": [
+          "금리 오른"
+         ]
+        },
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261224_0003923093",
+         "t": "12/26 06:00",
+         "w": [
+          "적자"
+         ]
+        }
+       ],
+       "neu": [
+        {
+         "s": "매일경제",
+         "u": "https://www.mk.co.kr/news/stock/12243168",
+         "t": "12/26 13:59",
+         "w": []
+        },
+        {
+         "s": "전자신문",
+         "u": "https://www.etnews.com/20261226000021",
+         "t": "12/26 12:28",
+         "w": []
+        },
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/2026122630247",
+         "t": "12/26 11:33",
+         "w": []
+        },
+        {
+         "s": "전자신문",
+         "u": "https://www.etnews.com/20261223000012",
+         "t": "12/26 09:30",
+         "w": []
+        },
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/202612252526i",
+         "t": "12/26 09:00",
+         "w": []
+        },
+        {
+         "s": "아시아경제",
+         "u": "https://view.asiae.co.kr/article/2026122210440661181",
+         "t": "12/26 07:25",
+         "w": []
+        }
+       ]
+      }
+     },
+     {
+      "id": "consumer",
+      "name": "유통·소비",
+      "pos": 1,
+      "neg": 2,
+      "neu": 9,
+      "total": 12,
+      "articles": 12,
+      "events": 12,
+      "pos_pct": 33,
+      "neg_pct": 67,
+      "enough": false,
+      "keywords": [
+       "백화점",
+       "여행",
+       "K뷰티"
+      ],
+      "links": {
+       "pos": [
+        {
+         "s": "전자신문",
+         "u": "https://www.etnews.com/20261226000009",
+         "t": "12/26 09:05",
+         "w": [
+          "확대",
+          "상승",
+          "성장"
+         ]
+        }
+       ],
+       "neg": [
+        {
+         "s": "연합뉴스",
+         "u": "https://www.yna.co.kr/view/AKR20261226040800073",
+         "t": "12/26 16:23",
+         "w": [
+          "급감"
+         ]
+        },
+        {
+         "s": "아시아경제",
+         "u": "https://view.asiae.co.kr/article/2026122411471751892",
+         "t": "12/26 06:22",
+         "w": [
+          "관세"
+         ]
+        }
+       ],
+       "neu": [
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/202612240395g",
+         "t": "12/26 21:00",
+         "w": []
+        },
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/2026122632737",
+         "t": "12/26 20:33",
+         "w": []
+        },
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/202612241656i",
+         "t": "12/26 20:00",
+         "w": []
+        },
+        {
+         "s": "매일경제",
+         "u": "https://www.mk.co.kr/news/business/12243176",
+         "t": "12/26 14:25",
+         "w": []
+        },
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/202612262835i",
+         "t": "12/26 11:00",
+         "w": []
+        },
+        {
+         "s": "전자신문",
+         "u": "https://www.etnews.com/20261226000011",
+         "t": "12/26 09:09",
+         "w": []
+        },
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261224_0003923241",
+         "t": "12/26 07:00",
+         "w": []
+        },
+        {
+         "s": "전자신문",
+         "u": "https://www.etnews.com/20261223000382",
+         "t": "12/26 06:00",
+         "w": []
+        },
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261223_0003920430",
+         "t": "12/26 00:00",
+         "w": []
+        }
+       ]
+      }
+     },
+     {
+      "id": "fin",
+      "name": "금융",
+      "pos": 0,
+      "neg": 1,
+      "neu": 6,
+      "total": 7,
+      "articles": 7,
+      "events": 7,
+      "pos_pct": 0,
+      "neg_pct": 100,
+      "enough": false,
+      "keywords": [],
+      "links": {
+       "pos": [],
+       "neg": [
+        {
+         "s": "매일경제",
+         "u": "https://www.mk.co.kr/news/economy/12243112",
+         "t": "12/26 09:05",
+         "w": [
+          "금리 상승",
+          "연체"
+         ]
+        }
+       ],
+       "neu": [
+        {
+         "s": "머니투데이",
+         "u": "https://www.mt.co.kr/sports/2026/12/26/2026122617240051085",
+         "t": "12/26 18:02",
+         "w": []
+        },
+        {
+         "s": "매일경제",
+         "u": "https://www.mk.co.kr/news/economy/12243213",
+         "t": "12/26 17:02",
+         "w": []
+        },
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/202612252526i",
+         "t": "12/26 09:00",
+         "w": []
+        },
+        {
+         "s": "파이낸셜뉴스",
+         "u": "https://www.fnnews.com/news/202612251017118999",
+         "t": "12/26 06:30",
+         "w": []
+        },
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261224_0003923780",
+         "t": "12/26 06:00",
+         "w": []
+        },
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261225_0003924012",
+         "t": "12/25 22:24",
+         "w": []
+        }
+       ]
+      }
+     },
+     {
+      "id": "ship",
+      "name": "조선·방산",
+      "pos": 0,
+      "neg": 0,
+      "neu": 5,
+      "total": 5,
+      "articles": 5,
+      "events": 5,
+      "pos_pct": null,
+      "neg_pct": null,
+      "enough": false,
+      "keywords": [],
+      "links": {
+       "pos": [],
+       "neg": [],
+       "neu": [
+        {
+         "s": "연합뉴스",
+         "u": "https://www.yna.co.kr/view/AKR20261226051100109",
+         "t": "12/26 21:33",
+         "w": []
+        },
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/202612252257i",
+         "t": "12/26 09:00",
+         "w": []
+        },
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261224_0003923415",
+         "t": "12/26 08:00",
+         "w": []
+        },
+        {
+         "s": "아시아경제",
+         "u": "https://view.asiae.co.kr/article/2026122413490470211",
+         "t": "12/26 07:14",
+         "w": [
+          "날개",
+          "악재"
+         ]
+        },
+        {
+         "s": "파이낸셜뉴스",
+         "u": "https://www.fnnews.com/news/202612221530510139",
+         "t": "12/26 06:59",
+         "w": []
+        }
+       ]
+      }
+     },
+     {
+      "id": "auto",
+      "name": "자동차",
+      "pos": 1,
+      "neg": 0,
+      "neu": 1,
+      "total": 2,
+      "articles": 2,
+      "events": 2,
+      "pos_pct": 100,
+      "neg_pct": 0,
+      "enough": false,
+      "keywords": [
+       "현대차"
+      ],
+      "links": {
+       "pos": [
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/2026122411216",
+         "t": "12/26 17:00",
+         "w": [
+          "오른"
+         ]
+        }
+       ],
+       "neg": [],
+       "neu": [
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/202612241290i",
+         "t": "12/26 08:00",
+         "w": []
+        }
+       ]
+      }
+     },
+     {
+      "id": "bio",
+      "name": "바이오·제약",
+      "pos": 1,
+      "neg": 0,
+      "neu": 1,
+      "total": 2,
+      "articles": 2,
+      "events": 2,
+      "pos_pct": 100,
+      "neg_pct": 0,
+      "enough": false,
+      "keywords": [],
+      "links": {
+       "pos": [
+        {
+         "s": "연합뉴스",
+         "u": "https://www.yna.co.kr/view/AKR20261224147700017",
+         "t": "12/26 06:00",
+         "w": [
+          "성장"
+         ]
+        }
+       ],
+       "neg": [],
+       "neu": [
+        {
+         "s": "전자신문",
+         "u": "https://www.etnews.com/20261226000012",
+         "t": "12/26 09:31",
+         "w": []
+        }
+       ]
+      }
+     },
+     {
+      "id": "platform",
+      "name": "인터넷·게임",
+      "pos": 0,
+      "neg": 0,
+      "neu": 2,
+      "total": 2,
+      "articles": 2,
+      "events": 2,
+      "pos_pct": null,
+      "neg_pct": null,
+      "enough": false,
+      "keywords": [],
+      "links": {
+       "pos": [],
+       "neg": [],
+       "neu": [
+        {
+         "s": "매일경제",
+         "u": "https://www.mk.co.kr/news/business/12243197",
+         "t": "12/26 15:50",
+         "w": []
+        },
+        {
+         "s": "연합뉴스",
+         "u": "https://www.yna.co.kr/view/AKR20261222163300017",
+         "t": "12/26 11:00",
+         "w": []
+        }
+       ]
+      }
+     },
+     {
+      "id": "energy",
+      "name": "에너지·화학",
+      "pos": 0,
+      "neg": 0,
+      "neu": 2,
+      "total": 2,
+      "articles": 2,
+      "events": 2,
+      "pos_pct": null,
+      "neg_pct": null,
+      "enough": false,
+      "keywords": [
+       "AI"
+      ],
+      "links": {
+       "pos": [],
+       "neg": [],
+       "neu": [
+        {
+         "s": "연합뉴스",
+         "u": "https://www.yna.co.kr/view/AKR20261224120400053",
+         "t": "12/26 08:36",
+         "w": []
+        },
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261224_0003922851",
+         "t": "12/26 07:00",
+         "w": []
+        }
+       ]
+      }
+     },
+     {
+      "id": "battery",
+      "name": "2차전지",
+      "pos": 0,
+      "neg": 0,
+      "neu": 1,
+      "total": 1,
+      "articles": 1,
+      "events": 1,
+      "pos_pct": null,
+      "neg_pct": null,
+      "enough": false,
+      "keywords": [],
+      "links": {
+       "pos": [],
+       "neg": [],
+       "neu": [
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/202612241290i",
+         "t": "12/26 08:00",
+         "w": []
+        }
+       ]
+      }
+     }
+    ],
+    "us": [
+     {
+      "id": "semi",
+      "name": "반도체",
+      "pos": 0,
+      "neg": 0,
+      "neu": 4,
+      "total": 4,
+      "articles": 4,
+      "events": 4,
+      "pos_pct": null,
+      "neg_pct": null,
+      "enough": false,
+      "keywords": [
+       "엔비디아"
+      ],
+      "links": {
+       "pos": [],
+       "neg": [],
+       "neu": [
+        {
+         "s": "전자신문",
+         "u": "https://www.etnews.com/20261226000047",
+         "t": "12/26 17:00",
+         "w": []
+        },
+        {
+         "s": "전자신문",
+         "u": "https://www.etnews.com/20261226000045",
+         "t": "12/26 16:38",
+         "w": []
+        },
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/202612262983i",
+         "t": "12/26 14:38",
+         "w": []
+        },
+        {
+         "s": "매일경제",
+         "u": "https://www.mk.co.kr/news/stock/12243168",
+         "t": "12/26 13:59",
+         "w": []
+        }
+       ]
+      }
+     },
+     {
+      "id": "ev",
+      "name": "전기차",
+      "pos": 0,
+      "neg": 0,
+      "neu": 3,
+      "total": 3,
+      "articles": 3,
+      "events": 2,
+      "pos_pct": null,
+      "neg_pct": null,
+      "enough": false,
+      "keywords": [
+       "테슬라",
+       "인도",
+       "무인"
+      ],
+      "links": {
+       "pos": [],
+       "neg": [],
+       "neu": [
+        {
+         "s": "뉴시스",
+         "u": "https://www.newsis.com/view/NISX20261226_0003924484",
+         "t": "12/26 21:42",
+         "w": []
+        },
+        {
+         "s": "전자신문",
+         "u": "https://www.etnews.com/20261226000062",
+         "t": "12/26 18:23",
+         "w": []
+        },
+        {
+         "s": "연합뉴스",
+         "u": "https://www.yna.co.kr/view/AKR20261226011200075",
+         "t": "12/26 07:56",
+         "w": []
+        }
+       ]
+      }
+     },
+     {
+      "id": "market",
+      "name": "미국 증시 전반",
+      "pos": 1,
+      "neg": 0,
+      "neu": 1,
+      "total": 2,
+      "articles": 2,
+      "events": 2,
+      "pos_pct": 100,
+      "neg_pct": 0,
+      "enough": false,
+      "keywords": [
+       "월가"
+      ],
+      "links": {
+       "pos": [
+        {
+         "s": "한국경제",
+         "u": "https://www.hankyung.com/article/202612262869i",
+         "t": "12/26 10:00",
+         "w": [
+          "회복"
+         ]
+        }
+       ],
+       "neg": [],
+       "neu": [
+        {
+         "s": "서울경제",
+         "u": "https://www.sedaily.com/article/20131063",
+         "t": "12/26 09:00",
+         "w": []
+        }
+       ]
+      }
+     },
+     {
+      "id": "bigtech",
+      "name": "빅테크",
+      "pos": 0,
+      "neg": 0,
+      "neu": 1,
+      "total": 1,
+      "articles": 1,
+      "events": 1,
+      "pos_pct": null,
+      "neg_pct": null,
+      "enough": false,
+      "keywords": [],
+      "links": {
+       "pos": [],
+       "neg": [],
+       "neu": [
+        {
+         "s": "연합뉴스",
+         "u": "https://www.yna.co.kr/view/AKR20261226024700075",
+         "t": "12/26 11:02",
+         "w": []
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-26",
    "slot": "am",
    "built_at": "2026-12-26T09:08:20+09:00",
    "from": "2026-12-25T09:08+09:00",
@@ -11327,2955 +12217,9 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-12-23",
-   "slot": "pm",
-   "built_at": "2026-12-23T20:33:38+09:00",
-   "from": "2026-12-22T20:33+09:00",
-   "to": "2026-12-23T20:33+09:00",
-   "articles": 1343,
-   "feeds": {
-    "hk_fin": 50,
-    "hk_eco": 50,
-    "hk_int": 50,
-    "hk_re": 50,
-    "hk_it": 50,
-    "mk_stock": 50,
-    "mk_eco": 50,
-    "yna_eco": 120,
-    "yna_mkt": 120,
-    "yna_int": 120,
-    "yna_ind": 120,
-    "ed_all": 50,
-    "mt_all": 100,
-    "hk_all": 50,
-    "mk_all": 50,
-    "fn_stock": 55,
-    "fn_fin": 25,
-    "fn_eco": 31,
-    "fn_ind": 68,
-    "ae_stock": 100,
-    "ae_eco": 100,
-    "nis_eco": 100,
-    "nis_ind": 100,
-    "nis_bank": 100,
-    "cb_all": 100,
-    "et_all": "실패: <urlopen error timed out>",
-    "inf_all": 50,
-    "sed_stock": 50
-   },
-   "cfg": "0245ddd7ef",
-   "markets": {
-    "kr": [
-     {
-      "id": "fin",
-      "name": "금융",
-      "pos": 16,
-      "neg": 9,
-      "neu": 59,
-      "total": 84,
-      "articles": 96,
-      "events": 60,
-      "pos_pct": 64,
-      "neg_pct": 36,
-      "enough": true,
-      "keywords": [
-       "이전",
-       "한국은행",
-       "보험료"
-      ],
-      "links": {
-       "pos": [
-        {
-         "s": "서울경제",
-         "u": "https://www.sedaily.com/article/20130469",
-         "t": "12/23 18:48",
-         "w": [
-          "오른",
-          "확대"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231824358249",
-         "t": "12/23 18:24",
-         "w": [
-          "오른"
-         ]
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122315563404809",
-         "t": "12/23 15:56",
-         "w": [
-          "오른"
-         ]
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/economy/12241300",
-         "t": "12/23 15:50",
-         "w": [
-          "오른"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223131400002",
-         "t": "12/23 15:35",
-         "w": [
-          "오른"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231434403520",
-         "t": "12/23 14:42",
-         "w": [
-          "오른"
-         ]
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/economy/12241480",
-         "t": "12/23 17:33",
-         "w": [
-          "오른"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612238546i",
-         "t": "12/23 16:44",
-         "w": [
-          "확대",
-          "오른"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921617",
-         "t": "12/23 16:16",
-         "w": [
-          "최대"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223115900030",
-         "t": "12/23 14:58",
-         "w": [
-          "확대"
-         ]
-        },
-        {
-         "s": "서울경제",
-         "u": "https://www.sedaily.com/article/20130263",
-         "t": "12/23 14:36",
-         "w": [
-          "돌파"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921023",
-         "t": "12/23 11:43",
-         "w": [
-          "돌파"
-         ]
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122314192033806",
-         "t": "12/23 14:19",
-         "w": [
-          "개선"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231045331130",
-         "t": "12/23 12:44",
-         "w": [
-          "돌파"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223067500008",
-         "t": "12/23 10:45",
-         "w": [
-          "상승"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223028400008",
-         "t": "12/23 08:46",
-         "w": [
-          "상승"
-         ]
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/stock/12240909",
-         "t": "12/23 07:40",
-         "w": [
-          "확대",
-          "개선"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223028100008",
-         "t": "12/23 08:44",
-         "w": [
-          "성장"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230730532104",
-         "t": "12/23 07:39",
-         "w": [
-          "오른"
-         ]
-        }
-       ],
-       "neg": [
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231013265653",
-         "t": "12/23 16:59",
-         "w": [
-          "해킹"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122388281",
-         "t": "12/23 18:04",
-         "w": [
-          "해킹",
-          "파산"
-         ]
-        },
-        {
-         "s": "서울경제",
-         "u": "https://www.sedaily.com/article/20130393",
-         "t": "12/23 17:39",
-         "w": [
-          "불안"
-         ]
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/economy/12241238",
-         "t": "12/23 15:00",
-         "w": [
-          "우려"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921344",
-         "t": "12/23 14:57",
-         "w": [
-          "하락"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223092000002",
-         "t": "12/23 13:40",
-         "w": [
-          "하락"
-         ]
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/economy/12241215",
-         "t": "12/23 14:34",
-         "w": [
-          "내린"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231031282920",
-         "t": "12/23 11:13",
-         "w": [
-          "하락"
-         ]
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122308320160048",
-         "t": "12/23 11:05",
-         "w": [
-          "연체"
-         ]
-        }
-       ],
-       "neu": [
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003922021",
-         "t": "12/23 20:29",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231925138272",
-         "t": "12/23 19:53",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223175200002",
-         "t": "12/23 19:56",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223157900002",
-         "t": "12/23 17:33",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921419",
-         "t": "12/23 15:07",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231824470433",
-         "t": "12/23 18:24",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231733510573",
-         "t": "12/23 18:24",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921905",
-         "t": "12/23 18:17",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612238837i",
-         "t": "12/23 18:11",
-         "w": []
-        },
-        {
-         "s": "서울경제",
-         "u": "https://www.sedaily.com/article/20130394",
-         "t": "12/23 17:40",
-         "w": []
-        },
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/finance/2026/12/23/2026122316280654272",
-         "t": "12/23 17:26",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231821554373",
-         "t": "12/23 18:21",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230841086904",
-         "t": "12/23 11:21",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231816302435",
-         "t": "12/23 18:16",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122389376",
-         "t": "12/23 18:07",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387681",
-         "t": "12/23 17:59",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921870",
-         "t": "12/23 17:52",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231741165134",
-         "t": "12/23 17:47",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231623269094",
-         "t": "12/23 17:17",
-         "w": []
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/economy/12241404",
-         "t": "12/23 17:05",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223147800030",
-         "t": "12/23 16:54",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921702",
-         "t": "12/23 16:40",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223120500002",
-         "t": "12/23 15:13",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921571",
-         "t": "12/23 16:39",
-         "w": []
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122310485817075",
-         "t": "12/23 11:21",
-         "w": []
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122311185825423",
-         "t": "12/23 11:18",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920805",
-         "t": "12/23 10:45",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231034553223",
-         "t": "12/23 10:43",
-         "w": []
-        },
-        {
-         "s": "서울경제",
-         "u": "https://www.sedaily.com/article/20130094",
-         "t": "12/23 10:17",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230942053216",
-         "t": "12/23 10:01",
-         "w": []
-        }
-       ]
-      }
-     },
-     {
-      "id": "realty",
-      "name": "건설·부동산",
-      "pos": 20,
-      "neg": 3,
-      "neu": 39,
-      "total": 62,
-      "articles": 67,
-      "events": 54,
-      "pos_pct": 87,
-      "neg_pct": 13,
-      "enough": true,
-      "keywords": [
-       "집값",
-       "수도권",
-       "아파트"
-      ],
-      "links": {
-       "pos": [
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223164351004",
-         "t": "12/23 20:21",
-         "w": [
-          "확대"
-         ]
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/economy/12241478",
-         "t": "12/23 17:33",
-         "w": [
-          "금리 뚝"
-         ]
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/economy/12241099",
-         "t": "12/23 11:11",
-         "w": [
-          "금리 하락"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920794",
-         "t": "12/23 11:00",
-         "w": [
-          "최대",
-          "금리 하락"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122388341",
-         "t": "12/23 17:40",
-         "w": [
-          "상승"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387331",
-         "t": "12/23 17:33",
-         "w": [
-          "상승"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387291",
-         "t": "12/23 17:32",
-         "w": [
-          "수주"
-         ]
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122317012234878",
-         "t": "12/23 17:01",
-         "w": [
-          "승인"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223147400003",
-         "t": "12/23 16:44",
-         "w": [
-          "승인"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921526",
-         "t": "12/23 15:43",
-         "w": [
-          "승인"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612238522i",
-         "t": "12/23 16:35",
-         "w": [
-          "상향"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223119051008",
-         "t": "12/23 16:16",
-         "w": [
-          "강세",
-          "상승"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223119000008",
-         "t": "12/23 14:49",
-         "w": [
-          "강세"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921562",
-         "t": "12/23 16:10",
-         "w": [
-          "최대"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612238391i",
-         "t": "12/23 15:59",
-         "w": [
-          "순매수",
-          "회복",
-          "훈풍"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223135200057",
-         "t": "12/23 15:54",
-         "w": [
-          "확대"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223062300002",
-         "t": "12/23 12:00",
-         "w": [
-          "최대"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223085400001",
-         "t": "12/23 11:48",
-         "w": [
-          "개선"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920896",
-         "t": "12/23 11:19",
-         "w": [
-          "확대"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612237533i",
-         "t": "12/23 11:15",
-         "w": [
-          "급등"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920631",
-         "t": "12/23 10:02",
-         "w": [
-          "최대"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230922564267",
-         "t": "12/23 09:30",
-         "w": [
-          "확대"
-         ]
-        }
-       ],
-       "neg": [
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122388031",
-         "t": "12/23 17:42",
-         "w": [
-          "하락"
-         ]
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122308320160048",
-         "t": "12/23 11:05",
-         "w": [
-          "연체"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230913453637",
-         "t": "12/23 11:00",
-         "w": [
-          "리스크"
-         ]
-        }
-       ],
-       "neu": [
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223164300004",
-         "t": "12/23 18:16",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921307",
-         "t": "12/23 19:59",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223172600001",
-         "t": "12/23 19:49",
-         "w": []
-        },
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/politics/2026/12/23/2026122319253615775",
-         "t": "12/23 19:30",
-         "w": []
-        },
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/sports/2026/12/23/2026122318231947351",
-         "t": "12/23 18:47",
-         "w": []
-        },
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/sports/2026/12/23/2026122318230931570",
-         "t": "12/23 18:33",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223163400061",
-         "t": "12/23 18:10",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122388511",
-         "t": "12/23 17:51",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920778",
-         "t": "12/23 12:06",
-         "w": [
-          "상승",
-          "하락"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223051300003",
-         "t": "12/23 12:00",
-         "w": [
-          "상승",
-          "하락"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230919185254",
-         "t": "12/23 11:00",
-         "w": [
-          "최대",
-          "하락"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231816140884",
-         "t": "12/23 11:00",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122388041",
-         "t": "12/23 17:42",
-         "w": []
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/realestate/12241510",
-         "t": "12/23 17:41",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387311",
-         "t": "12/23 17:34",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223151800008",
-         "t": "12/23 17:03",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223147000064",
-         "t": "12/23 17:03",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122370381",
-         "t": "12/23 16:35",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122370471",
-         "t": "12/23 16:34",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122370721",
-         "t": "12/23 16:32",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122370611",
-         "t": "12/23 16:32",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122370911",
-         "t": "12/23 16:31",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921296",
-         "t": "12/23 16:30",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921076",
-         "t": "12/23 12:50",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612238386i",
-         "t": "12/23 16:05",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921106",
-         "t": "12/23 16:00",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231504282086",
-         "t": "12/23 15:45",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231452391806",
-         "t": "12/23 15:27",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223114000009",
-         "t": "12/23 14:44",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921194",
-         "t": "12/23 14:43",
-         "w": [
-          "급등",
-          "우려"
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "id": "semi",
-      "name": "반도체",
-      "pos": 10,
-      "neg": 9,
-      "neu": 33,
-      "total": 52,
-      "articles": 67,
-      "events": 41,
-      "pos_pct": 53,
-      "neg_pct": 47,
-      "enough": true,
-      "keywords": [
-       "삼전",
-       "선반영",
-       "닉스"
-      ],
-      "links": {
-       "pos": [
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612238389i",
-         "t": "12/23 16:10",
-         "w": [
-          "수혜"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122370296",
-         "t": "12/23 09:26",
-         "w": [
-          "급등"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223015800008",
-         "t": "12/23 08:00",
-         "w": [
-          "랠리"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921953",
-         "t": "12/23 19:09",
-         "w": [
-          "상승",
-          "상승"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921043",
-         "t": "12/23 11:57",
-         "w": [
-          "상승",
-          "상승"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223169700003",
-         "t": "12/23 18:47",
-         "w": [
-          "상승"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612238530i",
-         "t": "12/23 16:36",
-         "w": [
-          "확대"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223082400083",
-         "t": "12/23 11:47",
-         "w": [
-          "확대"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612237212g",
-         "t": "12/23 10:41",
-         "w": [
-          "확대"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231558336065",
-         "t": "12/23 16:12",
-         "w": [
-          "회복",
-          "강세"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921537",
-         "t": "12/23 15:47",
-         "w": [
-          "선방",
-          "상승"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122369476",
-         "t": "12/23 09:18",
-         "w": [
-          "상승",
-          "강세"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223039900002",
-         "t": "12/23 11:00",
-         "w": [
-          "개선",
-          "증가"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612222137212850",
-         "t": "12/23 05:40",
-         "w": [
-          "성장"
-         ]
-        }
-       ],
-       "neg": [
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/world/2026/12/23/2026122318312291344",
-         "t": "12/23 19:47",
-         "w": [
-          "규제"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612239040i",
-         "t": "12/23 19:43",
-         "w": [
-          "비상"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223171500083",
-         "t": "12/23 19:14",
-         "w": [
-          "규제"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920652",
-         "t": "12/23 11:11",
-         "w": [
-          "규제",
-          "경고",
-          "우려"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920413",
-         "t": "12/23 10:34",
-         "w": [
-          "규제"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223029800073",
-         "t": "12/23 08:56",
-         "w": [
-          "규제",
-          "우려"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223006851072",
-         "t": "12/23 08:17",
-         "w": [
-          "하락"
-         ]
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122307553587442",
-         "t": "12/23 07:57",
-         "w": [
-          "급락",
-          "악재"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223006800072",
-         "t": "12/23 05:19",
-         "w": [
-          "하락"
-         ]
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/stock/12241539",
-         "t": "12/23 17:55",
-         "w": [
-          "악재"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921500",
-         "t": "12/23 16:39",
-         "w": [
-          "약세",
-          "하락",
-          "하락"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223037651008",
-         "t": "12/23 15:48",
-         "w": [
-          "급락",
-          "하락"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612236902i",
-         "t": "12/23 09:20",
-         "w": [
-          "급락",
-          "악재"
-         ]
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122306380272300",
-         "t": "12/23 11:05",
-         "w": [
-          "금리 상승"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230848082677",
-         "t": "12/23 08:55",
-         "w": [
-          "우려"
-         ]
-        }
-       ],
-       "neu": [
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223048951008",
-         "t": "12/23 15:52",
-         "w": [
-          "강세",
-          "우려"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612238074i",
-         "t": "12/23 15:12",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223090400089",
-         "t": "12/23 12:29",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223048900008",
-         "t": "12/23 09:52",
-         "w": [
-          "강세",
-          "우려"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223037600008",
-         "t": "12/23 09:16",
-         "w": [
-          "강세",
-          "급락"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223171400009",
-         "t": "12/23 19:25",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231826582409",
-         "t": "12/23 18:27",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231824424822",
-         "t": "12/23 18:24",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387881",
-         "t": "12/23 18:04",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122388261",
-         "t": "12/23 18:02",
-         "w": []
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/world/12241542",
-         "t": "12/23 17:56",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387591",
-         "t": "12/23 17:39",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387191",
-         "t": "12/23 17:29",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231703338729",
-         "t": "12/23 17:21",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122370791",
-         "t": "12/23 16:33",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223141900008",
-         "t": "12/23 16:30",
-         "w": [
-          "선방",
-          "하락"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921612",
-         "t": "12/23 16:16",
-         "w": [
-          "상승",
-          "충격"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230939552325",
-         "t": "12/23 09:47",
-         "w": [
-          "반등",
-          "악재"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231449112762",
-         "t": "12/23 16:22",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231458170483",
-         "t": "12/23 15:19",
-         "w": []
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/stock/12241246",
-         "t": "12/23 15:05",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921229",
-         "t": "12/23 14:09",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921189",
-         "t": "12/23 15:01",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223092700053",
-         "t": "12/23 12:36",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920700",
-         "t": "12/23 11:55",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223086100003",
-         "t": "12/23 11:45",
-         "w": [
-          "증가",
-          "둔화"
-         ]
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122300484120134",
-         "t": "12/23 11:30",
-         "w": []
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122311291673937",
-         "t": "12/23 11:29",
-         "w": []
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/stock/12241120",
-         "t": "12/23 11:27",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920858",
-         "t": "12/23 10:59",
-         "w": []
-        }
-       ]
-      }
-     },
-     {
-      "id": "energy",
-      "name": "에너지·화학",
-      "pos": 11,
-      "neg": 4,
-      "neu": 17,
-      "total": 32,
-      "articles": 32,
-      "events": 29,
-      "pos_pct": 73,
-      "neg_pct": 27,
-      "enough": true,
-      "keywords": [
-       "원전",
-       "체코원전",
-       "체코"
-      ],
-      "links": {
-       "pos": [
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122317012234878",
-         "t": "12/23 17:01",
-         "w": [
-          "승인"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223147400003",
-         "t": "12/23 16:44",
-         "w": [
-          "승인"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921526",
-         "t": "12/23 15:43",
-         "w": [
-          "승인"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921701",
-         "t": "12/23 16:41",
-         "w": [
-          "수주"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231558336065",
-         "t": "12/23 16:12",
-         "w": [
-          "회복",
-          "강세"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223136400051",
-         "t": "12/23 15:54",
-         "w": [
-          "승인"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921480",
-         "t": "12/23 15:31",
-         "w": [
-          "수주"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231519062452",
-         "t": "12/23 15:30",
-         "w": [
-          "승인"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920600",
-         "t": "12/23 11:49",
-         "w": [
-          "최고",
-          "상향"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231024417404",
-         "t": "12/23 10:28",
-         "w": [
-          "급등",
-          "기대감"
-         ]
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122214581428904",
-         "t": "12/23 07:25",
-         "w": [
-          "회복",
-          "상승"
-         ]
-        }
-       ],
-       "neg": [
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920749",
-         "t": "12/23 14:00",
-         "w": [
-          "규제"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612237422i",
-         "t": "12/23 10:55",
-         "w": [
-          "유가 최고"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612236814i",
-         "t": "12/23 08:33",
-         "w": [
-          "타격",
-          "유가 급등"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223008800072",
-         "t": "12/23 06:08",
-         "w": [
-          "유가 상승",
-          "유가 상승"
-         ]
-        }
-       ],
-       "neu": [
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/society/2026/12/23/2026122319190824006",
-         "t": "12/23 19:59",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387101",
-         "t": "12/23 18:12",
-         "w": []
-        },
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/policy/2026/12/23/2026122317411987791",
-         "t": "12/23 17:49",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122388651",
-         "t": "12/23 17:47",
-         "w": []
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/world/12241530",
-         "t": "12/23 17:46",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223067351057",
-         "t": "12/23 17:42",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231729041214",
-         "t": "12/23 17:39",
-         "w": []
-        },
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/policy/2026/12/23/2026122317162392012",
-         "t": "12/23 17:27",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223139400057",
-         "t": "12/23 16:33",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122370911",
-         "t": "12/23 16:31",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223134100017",
-         "t": "12/23 15:51",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223126100003",
-         "t": "12/23 15:10",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921361",
-         "t": "12/23 15:07",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231014058197",
-         "t": "12/23 11:23",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223043500009",
-         "t": "12/23 09:36",
-         "w": [
-          "최대",
-          "비상"
-         ]
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/columnists/12240955",
-         "t": "12/23 09:05",
-         "w": []
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/stock/12240923",
-         "t": "12/23 08:22",
-         "w": []
-        }
-       ]
-      }
-     },
-     {
-      "id": "consumer",
-      "name": "유통·소비",
-      "pos": 5,
-      "neg": 6,
-      "neu": 18,
-      "total": 29,
-      "articles": 29,
-      "events": 28,
-      "pos_pct": 45,
-      "neg_pct": 55,
-      "enough": true,
-      "keywords": [
-       "농식품부",
-       "쿠팡",
-       "삼양식품"
-      ],
-      "links": {
-       "pos": [
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/living/2026/12/23/2026122320122513166",
-         "t": "12/23 20:17",
-         "w": [
-          "돌파"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223114400030",
-         "t": "12/23 14:52",
-         "w": [
-          "최대"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387521",
-         "t": "12/23 17:31",
-         "w": [
-          "확대"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223140900053",
-         "t": "12/23 16:22",
-         "w": [
-          "최대"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920497",
-         "t": "12/23 11:00",
-         "w": [
-          "개선",
-          "상승"
-         ]
-        }
-       ],
-       "neg": [
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921978",
-         "t": "12/23 19:52",
-         "w": [
-          "제재",
-          "지연"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223170300081",
-         "t": "12/23 18:52",
-         "w": [
-          "해킹"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223133100053",
-         "t": "12/23 16:33",
-         "w": [
-          "취소"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921656",
-         "t": "12/23 16:29",
-         "w": [
-          "하향",
-          "감소"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921105",
-         "t": "12/23 16:00",
-         "w": [
-          "지연"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920531",
-         "t": "12/23 11:00",
-         "w": [
-          "관세",
-          "지연"
-         ]
-        }
-       ],
-       "neu": [
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/business/12241561",
-         "t": "12/23 18:24",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122388131",
-         "t": "12/23 17:59",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223160700030",
-         "t": "12/23 17:56",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387811",
-         "t": "12/23 17:53",
-         "w": [
-          "강세",
-          "부진"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122386891",
-         "t": "12/23 17:27",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223150700030",
-         "t": "12/23 17:16",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223143200104",
-         "t": "12/23 17:00",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223148100030",
-         "t": "12/23 16:59",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921310",
-         "t": "12/23 15:24",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223124700030",
-         "t": "12/23 15:14",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223120600030",
-         "t": "12/23 15:00",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921214",
-         "t": "12/23 14:45",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223085600017",
-         "t": "12/23 12:15",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920894",
-         "t": "12/23 11:09",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920547",
-         "t": "12/23 10:31",
-         "w": []
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/economy/12241027",
-         "t": "12/23 10:06",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920655",
-         "t": "12/23 10:02",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230845321131",
-         "t": "12/23 09:06",
-         "w": []
-        }
-       ]
-      }
-     },
-     {
-      "id": "platform",
-      "name": "인터넷·게임",
-      "pos": 6,
-      "neg": 2,
-      "neu": 15,
-      "total": 23,
-      "articles": 24,
-      "events": 20,
-      "pos_pct": 75,
-      "neg_pct": 25,
-      "enough": true,
-      "keywords": [
-       "플랫폼",
-       "금융상품",
-       "판매"
-      ],
-      "links": {
-       "pos": [
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223087951030",
-         "t": "12/23 17:12",
-         "w": [
-          "개선"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230854311386",
-         "t": "12/23 14:59",
-         "w": [
-          "돌파"
-         ]
-        },
-        {
-         "s": "서울경제",
-         "u": "https://www.sedaily.com/article/20130263",
-         "t": "12/23 14:36",
-         "w": [
-          "돌파"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921023",
-         "t": "12/23 11:43",
-         "w": [
-          "돌파"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921203",
-         "t": "12/23 14:06",
-         "w": [
-          "수주"
-         ]
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122216005829722",
-         "t": "12/23 07:30",
-         "w": [
-          "성장"
-         ]
-        }
-       ],
-       "neg": [
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223116200017",
-         "t": "12/23 14:56",
-         "w": [
-          "규제"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612237202g",
-         "t": "12/23 11:00",
-         "w": [
-          "뚝"
-         ]
-        }
-       ],
-       "neu": [
-        {
-         "s": "조선비즈",
-         "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GEYTIYRZMU2DONBTGQ4TQMTGMY/",
-         "t": "12/23 20:21",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122388131",
-         "t": "12/23 17:59",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387751",
-         "t": "12/23 17:46",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387631",
-         "t": "12/23 17:36",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612237313i",
-         "t": "12/23 10:52",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387321",
-         "t": "12/23 17:30",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612238393i",
-         "t": "12/23 16:04",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921060",
-         "t": "12/23 16:00",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921556",
-         "t": "12/23 15:56",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223127500017",
-         "t": "12/23 15:30",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223125900061",
-         "t": "12/23 15:15",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223078300002",
-         "t": "12/23 11:22",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921101",
-         "t": "12/23 13:49",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223073300075",
-         "t": "12/23 11:08",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612221556096337",
-         "t": "12/23 08:45",
-         "w": []
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122308301444680",
-         "t": "12/23 08:30",
-         "w": []
-        }
-       ]
-      }
-     },
-     {
-      "id": "auto",
-      "name": "자동차",
-      "pos": 3,
-      "neg": 1,
-      "neu": 11,
-      "total": 15,
-      "articles": 15,
-      "events": 13,
-      "pos_pct": 75,
-      "neg_pct": 25,
-      "enough": false,
-      "keywords": [
-       "현대차그룹",
-       "현대차",
-       "기탁"
-      ],
-      "links": {
-       "pos": [
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920839",
-         "t": "12/23 13:49",
-         "w": [
-          "호재"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230845077261",
-         "t": "12/23 08:46",
-         "w": [
-          "돌파"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612221110374735",
-         "t": "12/23 05:29",
-         "w": [
-          "기대감"
-         ]
-        }
-       ],
-       "neg": [
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920860",
-         "t": "12/23 11:08",
-         "w": [
-          "타격"
-         ]
-        }
-       ],
-       "neu": [
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387001",
-         "t": "12/23 18:39",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387141",
-         "t": "12/23 18:27",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230841188927",
-         "t": "12/23 08:44",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231822032416",
-         "t": "12/23 18:22",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387531",
-         "t": "12/23 17:32",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230913549842",
-         "t": "12/23 09:19",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223157600057",
-         "t": "12/23 17:28",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223109300054",
-         "t": "12/23 14:44",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223027800008",
-         "t": "12/23 08:42",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230835520410",
-         "t": "12/23 08:40",
-         "w": []
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122308270830123",
-         "t": "12/23 08:27",
-         "w": []
-        }
-       ]
-      }
-     },
-     {
-      "id": "bio",
-      "name": "바이오·제약",
-      "pos": 4,
-      "neg": 0,
-      "neu": 10,
-      "total": 14,
-      "articles": 14,
-      "events": 12,
-      "pos_pct": 100,
-      "neg_pct": 0,
-      "enough": false,
-      "keywords": [
-       "신약",
-       "획득",
-       "후보물질"
-      ],
-      "links": {
-       "pos": [
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231508270867",
-         "t": "12/23 15:11",
-         "w": [
-          "확대"
-         ]
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/stock/12241249",
-         "t": "12/23 15:09",
-         "w": [
-          "확대"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612238032i",
-         "t": "12/23 14:33",
-         "w": [
-          "상승"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612237898i",
-         "t": "12/23 14:20",
-         "w": [
-          "확대"
-         ]
-        }
-       ],
-       "neg": [],
-       "neu": [
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/industry/2026/12/23/2026122319373054025",
-         "t": "12/23 19:41",
-         "w": []
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/it/12241575",
-         "t": "12/23 18:41",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223131200055",
-         "t": "12/23 15:52",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921427",
-         "t": "12/23 15:35",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223115600062",
-         "t": "12/23 14:44",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223109400017",
-         "t": "12/23 14:28",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223085600017",
-         "t": "12/23 12:15",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920881",
-         "t": "12/23 10:59",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920849",
-         "t": "12/23 10:52",
-         "w": []
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122308561294170",
-         "t": "12/23 08:56",
-         "w": []
-        }
-       ]
-      }
-     },
-     {
-      "id": "ship",
-      "name": "조선·방산",
-      "pos": 4,
-      "neg": 3,
-      "neu": 6,
-      "total": 13,
-      "articles": 13,
-      "events": 13,
-      "pos_pct": 57,
-      "neg_pct": 43,
-      "enough": true,
-      "keywords": [
-       "협력사",
-       "기술",
-       "K조선"
-      ],
-      "links": {
-       "pos": [
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231824468876",
-         "t": "12/23 18:24",
-         "w": [
-          "수주"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231558336065",
-         "t": "12/23 16:12",
-         "w": [
-          "회복",
-          "강세"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231519062452",
-         "t": "12/23 15:30",
-         "w": [
-          "승인"
-         ]
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612211534025047",
-         "t": "12/23 06:59",
-         "w": [
-          "수주",
-          "훈풍",
-          "최대"
-         ]
-        }
-       ],
-       "neg": [
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921577",
-         "t": "12/23 16:35",
-         "w": [
-          "비상"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612237422i",
-         "t": "12/23 10:55",
-         "w": [
-          "유가 최고"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223029200008",
-         "t": "12/23 08:49",
-         "w": [
-          "하락"
-         ]
-        }
-       ],
-       "neu": [
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231830048359",
-         "t": "12/23 18:30",
-         "w": []
-        },
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/industry/2026/12/23/2026122316360039187",
-         "t": "12/23 18:24",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921648",
-         "t": "12/23 16:23",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231005139346",
-         "t": "12/23 10:21",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612221031081011",
-         "t": "12/23 09:00",
-         "w": []
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/business/12240747",
-         "t": "12/22 22:02",
-         "w": []
-        }
-       ]
-      }
-     },
-     {
-      "id": "battery",
-      "name": "2차전지",
-      "pos": 1,
-      "neg": 1,
-      "neu": 4,
-      "total": 6,
-      "articles": 6,
-      "events": 5,
-      "pos_pct": 50,
-      "neg_pct": 50,
-      "enough": false,
-      "keywords": [
-       "에코프",
-       "재무부담",
-       "장기신용등급"
-      ],
-      "links": {
-       "pos": [
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/industry/2026/12/23/2026122313191521978",
-         "t": "12/23 17:40",
-         "w": [
-          "수주"
-         ]
-        }
-       ],
-       "neg": [
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122315050953830",
-         "t": "12/23 15:05",
-         "w": [
-          "하향"
-         ]
-        }
-       ],
-       "neu": [
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/future/2026/12/23/2026122317233188786",
-         "t": "12/23 18:29",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921637",
-         "t": "12/23 16:23",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230836091533",
-         "t": "12/23 08:42",
-         "w": [
-          "수주",
-          "하향"
-         ]
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/stock/12240343",
-         "t": "12/23 05:00",
-         "w": []
-        }
-       ]
-      }
-     }
-    ],
-    "us": [
-     {
-      "id": "semi",
-      "name": "반도체",
-      "pos": 3,
-      "neg": 7,
-      "neu": 11,
-      "total": 21,
-      "articles": 21,
-      "events": 15,
-      "pos_pct": 30,
-      "neg_pct": 70,
-      "enough": true,
-      "keywords": [
-       "엔비디아",
-       "신용등급",
-       "강등"
-      ],
-      "links": {
-       "pos": [
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223169700003",
-         "t": "12/23 18:47",
-         "w": [
-          "상승"
-         ]
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122316354245598",
-         "t": "12/23 18:30",
-         "w": [
-          "확대",
-          "수혜",
-          "성장"
-         ]
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122310131381810",
-         "t": "12/23 10:15",
-         "w": [
-          "반등",
-          "순매수"
-         ]
-        }
-       ],
-       "neg": [
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003922018",
-         "t": "12/23 20:20",
-         "w": [
-          "하락"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223048000009",
-         "t": "12/23 10:28",
-         "w": [
-          "부진"
-         ]
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612236963i",
-         "t": "12/23 09:10",
-         "w": [
-          "경고"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223006851072",
-         "t": "12/23 08:17",
-         "w": [
-          "하락"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223006800072",
-         "t": "12/23 05:19",
-         "w": [
-          "하락"
-         ]
-        },
-        {
-         "s": "매일경제",
-         "u": "https://www.mk.co.kr/news/business/12240910",
-         "t": "12/23 07:45",
-         "w": [
-          "하락"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223009851072",
-         "t": "12/23 07:10",
-         "w": [
-          "하락",
-          "하락"
-         ]
-        }
-       ],
-       "neu": [
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387791",
-         "t": "12/23 17:57",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223004051075",
-         "t": "12/23 04:36",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223004000075",
-         "t": "12/23 03:09",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921576",
-         "t": "12/23 17:15",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612238483i",
-         "t": "12/23 16:29",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223119200009",
-         "t": "12/23 15:16",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223119600009",
-         "t": "12/23 14:54",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612237780i",
-         "t": "12/23 13:07",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122370957",
-         "t": "12/23 10:27",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223031300009",
-         "t": "12/23 09:13",
-         "w": []
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920387",
-         "t": "12/23 10:02",
-         "w": []
-        }
-       ]
-      }
-     },
-     {
-      "id": "market",
-      "name": "미국 증시 전반",
-      "pos": 1,
-      "neg": 3,
-      "neu": 6,
-      "total": 10,
-      "articles": 10,
-      "events": 9,
-      "pos_pct": 25,
-      "neg_pct": 75,
-      "enough": false,
-      "keywords": [
-       "엔비디아",
-       "월가",
-       "강등"
-      ],
-      "links": {
-       "pos": [
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003920750",
-         "t": "12/23 11:20",
-         "w": [
-          "최대"
-         ]
-        }
-       ],
-       "neg": [
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612236963i",
-         "t": "12/23 09:10",
-         "w": [
-          "경고"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223009851072",
-         "t": "12/23 07:10",
-         "w": [
-          "하락",
-          "하락"
-         ]
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223009800072",
-         "t": "12/23 06:35",
-         "w": [
-          "규제",
-          "하락"
-         ]
-        }
-       ],
-       "neu": [
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612238113i",
-         "t": "12/23 17:06",
-         "w": [
-          "회복",
-          "하락"
-         ]
-        },
-        {
-         "s": "뉴시스",
-         "u": "https://www.newsis.com/view/NISX20261223_0003921189",
-         "t": "12/23 15:01",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612236823i",
-         "t": "12/23 08:49",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223004051075",
-         "t": "12/23 04:36",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223004000075",
-         "t": "12/23 03:09",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223000300009",
-         "t": "12/23 00:01",
-         "w": []
-        }
-       ]
-      }
-     },
-     {
-      "id": "bigtech",
-      "name": "빅테크",
-      "pos": 0,
-      "neg": 1,
-      "neu": 7,
-      "total": 8,
-      "articles": 8,
-      "events": 4,
-      "pos_pct": 0,
-      "neg_pct": 100,
-      "enough": false,
-      "keywords": [
-       "집중",
-       "미국AI에이전트액티브",
-       "편입"
-      ],
-      "links": {
-       "pos": [],
-       "neg": [
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/2026122387641",
-         "t": "12/23 17:37",
-         "w": [
-          "공포"
-         ]
-        }
-       ],
-       "neu": [
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/future/2026/12/23/2026122317522085851",
-         "t": "12/23 18:31",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230956430296",
-         "t": "12/23 10:00",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223041700008",
-         "t": "12/23 09:30",
-         "w": []
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122309001320156",
-         "t": "12/23 09:00",
-         "w": []
-        },
-        {
-         "s": "한국경제",
-         "u": "https://www.hankyung.com/article/202612237085i",
-         "t": "12/23 09:35",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230853331513",
-         "t": "12/23 09:06",
-         "w": []
-        },
-        {
-         "s": "아시아경제",
-         "u": "https://view.asiae.co.kr/article/2026122308043508919",
-         "t": "12/23 08:04",
-         "w": []
-        }
-       ]
-      }
-     },
-     {
-      "id": "ev",
-      "name": "전기차",
-      "pos": 0,
-      "neg": 0,
-      "neu": 3,
-      "total": 3,
-      "articles": 3,
-      "events": 3,
-      "pos_pct": null,
-      "neg_pct": null,
-      "enough": false,
-      "keywords": [
-       "테슬라"
-      ],
-      "links": {
-       "pos": [],
-       "neg": [],
-       "neu": [
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612231700004756",
-         "t": "12/23 17:10",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223115300009",
-         "t": "12/23 14:39",
-         "w": []
-        },
-        {
-         "s": "파이낸셜뉴스",
-         "u": "https://www.fnnews.com/news/202612230836091533",
-         "t": "12/23 08:42",
-         "w": [
-          "수주",
-          "하향"
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "id": "health",
-      "name": "헬스케어",
-      "pos": 0,
-      "neg": 0,
-      "neu": 2,
-      "total": 2,
-      "articles": 2,
-      "events": 2,
-      "pos_pct": null,
-      "neg_pct": null,
-      "enough": false,
-      "keywords": [],
-      "links": {
-       "pos": [],
-       "neg": [],
-       "neu": [
-        {
-         "s": "머니투데이",
-         "u": "https://www.mt.co.kr/stock/2026/12/23/2026122318327061048",
-         "t": "12/23 18:41",
-         "w": []
-        },
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223129200007",
-         "t": "12/23 15:26",
-         "w": []
-        }
-       ]
-      }
-     },
-     {
-      "id": "fin",
-      "name": "금융",
-      "pos": 1,
-      "neg": 0,
-      "neu": 0,
-      "total": 1,
-      "articles": 1,
-      "events": 1,
-      "pos_pct": 100,
-      "neg_pct": 0,
-      "enough": false,
-      "keywords": [],
-      "links": {
-       "pos": [
-        {
-         "s": "연합뉴스",
-         "u": "https://www.yna.co.kr/view/AKR20261223123900089",
-         "t": "12/23 15:14",
-         "w": [
-          "강세"
-         ]
-        }
-       ],
-       "neg": [],
-       "neu": []
-      }
-     }
-    ]
-   }
   }
  ],
  "history": [
-  {
-   "date": "2026-10-16",
-   "slot": "am",
-   "kr": {
-    "realty": 70,
-    "semi": 27,
-    "fin": 63,
-    "energy": 54,
-    "consumer": 67,
-    "bio": 20
-   },
-   "us": {
-    "market": 67,
-    "bigtech": 17
-   }
-  },
   {
    "date": "2026-10-16",
    "slot": "pm",
@@ -16046,6 +13990,15 @@
    "kr": {
     "fin": 29,
     "semi": 12
+   },
+   "us": {}
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "pm",
+   "kr": {
+    "realty": 60,
+    "semi": 38
    },
    "us": {}
   }
